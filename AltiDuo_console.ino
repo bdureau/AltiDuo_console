@@ -1,6 +1,6 @@
 /*
-  Model Rocket dual altimeter Ver 1.7
-  Copyright Boris du Reau 2012-2021
+  Model Rocket dual altimeter Ver 1.9
+  Copyright Boris du Reau 2012-2023
 
   This is using a BMP085 presure sensor and an Atmega 328
   The following should fire the main at apogee if it is at least 50m above ground of the launch site
@@ -36,6 +36,8 @@
   allow events
   major re-write
   Major changes on  version 1.8
+  Compatibility with the latest console app
+  Major changes on  version 1.9
   Compatibility with the latest console app
 */
 
@@ -213,7 +215,18 @@ void setup()
   //Presure Sensor Initialisation
   // Note that BMP180 is compatible with the BMP085 library
   // Low res should work better at high speed
-  bmp.begin( config.altimeterResolution);
+  //bmp.begin( config.altimeterResolution);
+  if (!bmp.begin( config.altimeterResolution)) {
+    Serial.println("Could not find a valid BMP085 sensor, check wiring!");
+    while (1) {
+      shortBeep();
+      delay(500);
+      shortBeep();
+      delay(500);
+      longBeep();
+      delay(500);
+      }
+  }
 
   //our drogue has not been fired
   //apogeeHasFired = false;

@@ -25,7 +25,7 @@
 //////////// do not change anything after unless you know what you are doing /////////////////////
 
 #define MAJOR_VERSION 1
-#define MINOR_VERSION 8
+#define MINOR_VERSION 9
 #define CONFIG_START 32
 
 
@@ -64,7 +64,7 @@ struct ConfigStruct {
   int beepingFrequency;       // this beeping frequency can be changed
   int nbrOfMeasuresForApogee; //how many measure to decide that apogee has been reached
   int endRecordAltitude;      // stop recording when landing define under which altitude we are not recording
-  int recordTemperature;      //decide if we want to record temperature
+  int telemetryType;          //telemetry module type 0 is fast, 1 is average, 2 is slow
   int superSonicDelay;        //nbr of ms during when we ignore any altitude measurements
   long connectionSpeed;       //altimeter connection baudrate
   int altimeterResolution;    // BMP sensor resolution
