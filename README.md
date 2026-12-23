@@ -25,3 +25,7 @@ You will need to use a USB/TTL adapter to connect the altimeter to your computer
 
 # Hardware
 You can either build the AltiDuo board as a kit or use an Arduino Uno/Nano/pro and make a shield. 
+
+## Website
+
+Documentation and more information about my altimeters and my rocketry projects: [Bear Altimeters](https://bear.altimeter.bdureau.com/)
