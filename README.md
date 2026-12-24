@@ -6,10 +6,10 @@ It is possible to use a terminal to send some sort of AT command to the altimete
 You will need a USB cable or a bluetooth module
 
 # Talking to the altimeter using graphical user interfaces
-- an Android application that can run on any Android device that is running at least Android 4.2. The application is called [BearConsole](https://github.com/bdureau/BearConsole2)
+- an Android application that can run on any Android device that is running at least Android 7.0. The application is called [BearConsole](https://github.com/bdureau/BearConsole2)
 
 # Communicating with the altimeter board
-The AltiServo board can communicate using the serial connector. On the serial connector you can plug several devices:
+The AltiDuo board can communicate using the serial connector. On the serial connector you can plug several devices:
 - a USB/ttl module
 - a bluetooth module
 - a 3DR telemetry module
@@ -20,7 +20,7 @@ Any serial module should work. The firmware will have to be changed depending on
 # Building the code
 You will need to download the Arduino ide from the [Arduino web site](https://www.arduino.cc/). 
 You have to load the Arduino Uno boot loader to your ATmega328 micro controller. 
-Make sure that you download the [support library](https://github.com/bdureau/AltimetersLibs) for the BMP085 sensor and copy them to the Arduino library folder. To compile it you need to choose the Arduino Uno board and the correct USB port.
+Make sure that you download the VirtualDelay library (avdweb_VirtualDelay) from my [support libraries](https://github.com/bdureau/AltimetersLibs) and copy it to the Arduino library folder. The library for the BMP085 sensor is included with the code. To compile it you need to choose the Arduino Uno board and the correct USB port.
 You will need to use a USB/TTL adapter to connect the altimeter to your computer, refer to the documentation.
 
 # Hardware
